@@ -1,0 +1,1 @@
+The essential starting point is Maxwell's equations in the frequency domain (which means we assume each field depends on some spatially dependent function and a time dependent term that is just $e^{i\omega t}$
