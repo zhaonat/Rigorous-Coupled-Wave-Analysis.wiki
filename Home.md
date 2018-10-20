@@ -9,7 +9,7 @@ RCWA
 
 TMM
 isotropic case implemented and working
-# potential bug at off-normal incidence, but I believe it is due to my lack of understanding, but still checking
+potential bug at off-normal incidence, but I believe it is due to my lack of understanding, but still checking
 
 PWEM
 TE and TM solvers in 2D implemented
