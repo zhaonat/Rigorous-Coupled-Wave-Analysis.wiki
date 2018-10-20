@@ -10,6 +10,7 @@ RCWA
 TMM
 isotropic case implemented and working
 Check the bragg mirror case at off incidence, may have a bug
+off-normal incidence seems to have a bug
 
 PWEM
 TE and TM solvers in 2D implemented
