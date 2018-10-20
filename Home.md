@@ -1,7 +1,10 @@
 #Welcome to the Rigorous-Coupled-Wave-Analysis wiki!
 
-Project Status
+##Overview
+Most of the formalism used to develop the code here was taken from the lectures from this course.
+http://emlab.utep.edu/ee5390cem.htm
 
+Project Status
 RCWA
 1D case: TE Scattering matrix and Gaylord formalism working
          TM case still needs work
